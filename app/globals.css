@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #1B2A4A;
+  --color-navy-light: #243560;
+  --color-gold: #C9973A;
+  --color-gold-light: #D4A94F;
+  --color-offwhite: #F9F7F4;
+  --color-charcoal: #2C2C2C;
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-playfair);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-offwhite);
+  color: var(--color-charcoal);
+}
